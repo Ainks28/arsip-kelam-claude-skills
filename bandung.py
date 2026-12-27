@@ -54,8 +54,7 @@ try:
  if s['t']>1037: gagal('Sampai stasiun telat, kereta 17.17 jalan!')
  bayar(5000); s['t']=1075; print('🚂💨 Bandung → Padalarang, tiba 17.55')
  c=pilih('Ke Cipatat naik apa? Siliwangi terakhir 19.30!',[('Angkot Rp12.000, 50 menit',(12000,50)),('Ojek Rp35.000, 35 menit',(35000,35))])
- while not bayar(c[0]):
-  c=pilih('Pilih yang lain',[('Angkot Rp12.000, 50 menit',(12000,50)),('Ojek Rp35.000, 35 menit',(35000,35))])
+ if not bayar(c[0]): print('🙏 Uang kurang, sopir baik hati ngasih nebeng gratis!')
  s['t']+=c[1]; acak(); st()
  if s['t']>1170: gagal('Siliwangi terakhir berangkat! Nginep di Cipatat.')
  bayar(5000); print('🚂💨 Cipatat → Sukabumi, tiba 21.45')
